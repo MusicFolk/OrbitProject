@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Register - Orbit</title></head>
+<body>
+<h1>Register</h1>
+<form method="post" th:action="@{/auth/register}">
+    <input type="text" name="fullName" placeholder="Full name"/>
+    <input type="email" name="email" placeholder="Email"/>
+    <input type="password" name="password" placeholder="Password"/>
+    <button type="submit">Create account</button>
+</form>
+</body>
+</html>

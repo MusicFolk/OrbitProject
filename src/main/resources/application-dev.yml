@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/orbit
+    username: orbit_user
+    password: orbit_pass
+  jpa:
+    show-sql: true
